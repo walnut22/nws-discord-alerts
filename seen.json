@@ -1516,5 +1516,8 @@
   "urn:oid:2.49.0.1.840.0.9e9c45afc76177bf8dee9386474d4a8c40e67a1d.002.1",
   "urn:oid:2.49.0.1.840.0.f01460ac2bd29fa47bb88dec12222c4a05288bab.001.1",
   "urn:oid:2.49.0.1.840.0.79146f04cedafee12ac8e98d5103df044a90c01c.002.2",
-  "urn:oid:2.49.0.1.840.0.9a9cfbe9332fa6f7fe4e531302a563b4adfe9f7d.001.1"
+  "urn:oid:2.49.0.1.840.0.9a9cfbe9332fa6f7fe4e531302a563b4adfe9f7d.001.1",
+  "urn:oid:2.49.0.1.840.0.aecc04cb2e0df14c8f0cb9d1fdb3a2f53eddf26e.002.1",
+  "urn:oid:2.49.0.1.840.0.4ff0cef8f3d09ee7eff5064e0d1bb3e918721b3e.002.1",
+  "urn:oid:2.49.0.1.840.0.4ff0cef8f3d09ee7eff5064e0d1bb3e918721b3e.002.2"
 ]
